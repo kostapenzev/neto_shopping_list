@@ -1,0 +1,4 @@
+streamlit>=1.31.0
+gigachat>=0.3.0a1
+python-dotenv>=1.0.0
+httpx2>=2.18.0
